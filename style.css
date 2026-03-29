@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background-color: #f0a4ef;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px;
+    background:#f4f4f4;
+}
+
+button{
+    padding:10px 20px;
+    background:blue;
+    color:white;
+    border:none;
+}
+
+.features{
+    text-align:center;
+    padding:40px;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
